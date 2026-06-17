@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliapi"
+dynamic = ["version"]
+description = "Unified CLI and HTTP API based on argparse and fastapi."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Edward Grundy", email = "ed@bayis.co.uk" }
+]
+requires-python = ">=3.10"
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "fastapi",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "twine",
+    "setuptools-scm>=8",
+    "uvicorn",
+    "httpx",
+    "pytest",
+    "pytest-asyncio",
+]
+
+[project.urls]
+Source = "https://github.com/bayinfosys/cliapi"
+PyPI = "https://pypi.org/project/cliapi"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cliapi*"]
+
+[tool.setuptools_scm]
