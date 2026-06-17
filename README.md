@@ -1,10 +1,21 @@
 # cliapi
 
-`cliapi` implements the command design pattern and exports command function
-definitions to a CLI via argparse and an API via FastAPI. Your code defines
-the command interface directly in Python; the external interfaces are derived
-from that specification. Both surfaces remain in sync, exposing the same
-features.
+Write a Python function once. Expose it as a CLI command and a REST API
+endpoint, automatically and always in sync.
+
+`cliapi` is a Python library for teams building tools that need to work
+both at the terminal and over HTTP. Define your command interface once in
+Python; `cliapi` derives the argparse CLI and the FastAPI HTTP API from
+the same source. The two surfaces cannot diverge because they share a
+single definition.
+
+Useful for: inference pipelines, internal tooling, data processing
+services, and any project where a human operator and an automated client
+need to drive the same underlying logic.
+
+Built and used by [Bay Information Systems](https://www.bayis.co.uk) in
+[Marigold](https://marigold.run) (private model inference pipelines) and
+[Reheat](https://www.bayis.co.uk/reheat) (search intent clustering).
 
 
 ## Install

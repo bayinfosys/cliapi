@@ -40,6 +40,7 @@ dev = [
 ]
 
 [project.urls]
+Owner = "https://www.bayis.co.uk"
 Source = "https://github.com/bayinfosys/cliapi"
 PyPI = "https://pypi.org/project/cliapi"
 
